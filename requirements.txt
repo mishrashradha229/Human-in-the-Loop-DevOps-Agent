@@ -1,0 +1,8 @@
+streamlit
+# google-generativeai
+# pyGithub
+pandas
+# reportlab
+# pip install -r requirements.txt
+# streamlit run app.
+# python -m venv venv
